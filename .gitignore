@@ -1,0 +1,9 @@
+# Git
+.git/
+
+# macOS
+.DS_Store
+
+# Environment (just in case)
+.env
+.env.*
